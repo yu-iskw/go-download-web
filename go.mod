@@ -1,11 +1,12 @@
 module github.com/antsanchez/go-download-web
 
 go 1.21
+toolchain go1.23.7
 
 require (
 	github.com/stretchr/testify v1.9.0
 	go.uber.org/mock v0.4.0
-	golang.org/x/net v0.6.0
+	golang.org/x/net v0.36.0
 )
 
 require (
